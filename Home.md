@@ -1,26 +1,23 @@
-## TL;DR
-```
-curl -O https://github.com/waffle-ops/waffle/releases/latest/download/waffle.phar
-chmod +x waffle.phar
-mv waffle.phar /usr/local/bin/wfl
-wfl list
-```
+Thanks for checking out the Waffle Wiki! Check out the links below to find out more about ow Waffle works.
 
-## Install waffle.phar (Recommended)
-1. Ensure you have PHP installed.
-1. Ensure you have any other dependencies for your projects installed (composer, drush, etc...). These tools should be on your $PATH so that waffle can use them.
-1. Download the latest waffle.phar [release page](https://github.com/waffle-ops/waffle/releases/latest)
-1. Move waffle.phar to a directory that is on you $PATH (ex `/usr/local/bin/`, a bash alias, etc...)
-1. Rename waffle.phar to `wfl`
-1. Make sure that `wfl` is executable
-1. That's it! Try running `wfl list`.
+**[Overview](https://github.com/waffle-ops/waffle/wiki/Overview)**
 
-## Install via Source
-Note: Installing via source is recommended only if you planning on modifying the code.
-1. Ensure you have PHP installed.
-1. Ensure you have composer installed.
-1. Ensure you have any other dependencies for your projects installed (composer, drush, etc...). These tools should be on your $PATH so that waffle can use them.
-1. Clone the repository
-1. Run `composer install` in the project directory
-1. Add the executable at `bin/wfl` to your $PATH
-1. You should be all set. Try running `wfl --version`
+**[Getting Started](https://github.com/waffle-ops/waffle/wiki/Getting-Started)**
+
+___
+
+**Documentation**
+
+**[Configuration](https://github.com/waffle-ops/waffle/wiki/Configuration)**
+
+**Commands** (Coming Soon)
+
+**Tasks** (Coming Soon)
+
+**Recipes** (Coming Soon)
+
+**Defining Custom Tasks** (Coming Soon)
+
+**Defining Custom Recipes** (Coming Soon)
+
+**[Environment Variables](https://github.com/waffle-ops/waffle/wiki/Environment-Variables)**
