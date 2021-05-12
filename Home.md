@@ -1,4 +1,4 @@
-Thanks for checking out the Waffle Wiki! Check out the links below to find out more about ow Waffle works.
+Thanks for checking out the Waffle Wiki! Check out the links below to find out more about how Waffle works.
 
 **[Overview](https://github.com/waffle-ops/waffle/wiki/Overview)**
 
