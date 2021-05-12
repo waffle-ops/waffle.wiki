@@ -10,14 +10,14 @@ ___
 
 **[Configuration](https://github.com/waffle-ops/waffle/wiki/Configuration)**
 
-**Commands** (Coming Soon)
+**[Commands](https://github.com/waffle-ops/waffle/wiki/Commands)**
 
-**Tasks** (Coming Soon)
+**[Tasks](https://github.com/waffle-ops/waffle/wiki/Tasks)**
 
-**Recipes** (Coming Soon)
+**[Recipes](https://github.com/waffle-ops/waffle/wiki/Recipes)**
 
-**Defining Custom Tasks** (Coming Soon)
+**[Defining Custom Tasks](https://github.com/waffle-ops/waffle/wiki/Configuration#recipes)**
 
-**Defining Custom Recipes** (Coming Soon)
+**[Defining Custom Recipes](https://github.com/waffle-ops/waffle/wiki/Configuration#recipes)**
 
 **[Environment Variables](https://github.com/waffle-ops/waffle/wiki/Environment-Variables)**
