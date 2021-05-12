@@ -21,7 +21,7 @@ Example:
 build-backend:
   strategy: composer
 ```
-TODO
+If defined, Waffle will use this as the defaults for the `build-backend` task.
 ___
 
 
@@ -30,9 +30,9 @@ Example:
 ```
 build-frontend:
   strategy: gulp
-  dir: path/to/your/gulpfile.js
+  dir: path/to/your/theme
 ```
-TODO
+If defined, Waffle will use this as the defaults for the `build-backend` task.
 ___
 
 
@@ -46,26 +46,6 @@ This is for the cms the project is using. Currently, `drupal7`, `drupal8`, and `
 
 You can add other values here as well such as `custom` or `laravel`. However, you will be responsible for providing your own tasks and recipes if you choose to do so as the preconfigured tasks and recipes only support Drupal and Wordpress.
 ___
-
-
-## `command_prefix`
-Example:
-```
-command_prefix: lando
-```
-TODO
-___
-
-
-
-## `composer_path`
-Example:
-```
-command_prefix: lando
-```
-TODO
-___
-
 
 
 ## `default_upstream`
@@ -103,17 +83,6 @@ This is for the hosting provider of the project is using. Currently, `acquia`, a
 
 You can add other values here as well such as `custom` or `platformsh`. However, you will be responsible for providing your own tasks and recipes if you choose to do so as the preconfigured tasks and recipes only support Acquia and Pantheon.
 ___
-
-
-
-## `local_settings_filename`
-Example:
-```
-local_settings_filename: 'settings.local.php'
-```
-TODO -- possibly going to be deprecated.
-___
-
 
 
 ## `recipes`
@@ -165,16 +134,6 @@ tasks:
   site-sync: "../my/custom/site-sync.sh"
 ```
 ___
-
-
-## `timeout`
-Example:
-```
-timeout: 300
-```
-TODO
-___
-
 
 
 ## `upstreams`
