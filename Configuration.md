@@ -15,6 +15,27 @@ If your Drush alias is normally `@mycoolproject.prod`, you only need to provide 
 ___
 
 
+## `build-backend`
+Example:
+```
+build-backend:
+  strategy: composer
+```
+TODO
+___
+
+
+## `build-frontend`
+Example:
+```
+build-frontend:
+  strategy: gulp
+  dir: path/to/your/gulpfile.js
+```
+TODO
+___
+
+
 
 ## `cms`
 Example:
@@ -24,6 +45,25 @@ cms: drupal8
 This is for the cms the project is using. Currently, `drupal7`, `drupal8`, and `wordpress` are supported.
 
 You can add other values here as well such as `custom` or `laravel`. However, you will be responsible for providing your own tasks and recipes if you choose to do so as the preconfigured tasks and recipes only support Drupal and Wordpress.
+___
+
+
+## `command_prefix`
+Example:
+```
+command_prefix: lando
+```
+TODO
+___
+
+
+
+## `composer_path`
+Example:
+```
+command_prefix: lando
+```
+TODO
 ___
 
 
@@ -42,6 +82,18 @@ ___
 
 
 
+## `environment-variables`
+Example:
+```
+environment-variables:
+  COMPOSER_MEMORY_LIMIT: 1G
+  SOME_OTHER_VARIABLE: 'some_value'
+```
+TODO
+___
+
+
+
 ## `host`
 Example:
 ```
@@ -50,6 +102,16 @@ host: acquia
 This is for the hosting provider of the project is using. Currently, `acquia`, and `pantheon` are supported.
 
 You can add other values here as well such as `custom` or `platformsh`. However, you will be responsible for providing your own tasks and recipes if you choose to do so as the preconfigured tasks and recipes only support Acquia and Pantheon.
+___
+
+
+
+## `local_settings_filename`
+Example:
+```
+local_settings_filename: 'settings.local.php'
+```
+TODO -- possibly going to be deprecated.
 ___
 
 
@@ -102,7 +164,17 @@ Custom tasks can _also_ override recipes provided by Waffle. You can override a 
 tasks:
   site-sync: "../my/custom/site-sync.sh"
 ```
----
+___
+
+
+## `timeout`
+Example:
+```
+timeout: 300
+```
+TODO
+___
+
 
 
 ## `upstreams`
@@ -111,3 +183,4 @@ Example:
 upstreams: dev, test, prod, live
 ```
 These are the upstream environments that you want Waffle to interact with.
+___

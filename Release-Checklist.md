@@ -4,7 +4,7 @@ You can ignore this -- this is for the maintainers to make sure they don't break
 - [ ] Open a PR with the staged work.
 - [ ] Run Optimize imports
 - [ ] Run tests
-- [ ] Bump version number
+- [ ] Bump version number + open a PR
 - [ ] Merge PR
 - [ ] Build phar
 - [ ] Create release (and attach phar)
