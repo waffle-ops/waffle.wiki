@@ -28,12 +28,12 @@ any time Waffle would make a `drush` call, it will prefix it with `lando` (ie `d
 All cli tools supported by Waffle can use this system (composer, drush, git, gulp, compass, npm, symfony, wp, etc...)
 
 Note: This system can also allow you to target different versions of tools. If you had both composer 1.x and composer 2.x
-installed and they exist on your path as `composer` and `composer2`, respectively. Then you could use:
+installed and they exist on your path as `composer1` and `composer`, respectively. Then you could use:
 ```
 bin:
-  composer: 'composer2'
+  composer: 'composer1'
 ```
-to route all composer calls from Waffle to Composer 2.x.
+to route all composer calls from Waffle to Composer 1.x.
 ___
 
 
