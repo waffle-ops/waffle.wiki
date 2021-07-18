@@ -14,6 +14,28 @@ The `alias` is synonymous with a Drush alias. Wordpress sites on Pantheon also s
 If your Drush alias is normally `@mycoolproject.prod`, you only need to provide `mycoolproject` here.
 ___
 
+## `bin`
+Example:
+```
+bin:
+  drush: 'lando drush'
+  npm: 'lando npm'
+  gulp: 'lando gulp'
+```
+The `bin` config item allows you to alter the way that Waffle calls external tools. In the example above,
+any time Waffle would make a `drush` call, it will prefix it with `lando` (ie `drush cr` => `lando drush cr`).
+
+All cli tools supported by Waffle can use this system (composer, drush, git, gulp, compass, npm, symfony, wp, etc...)
+
+Note: This system can also allow you to target different versions of tools. If you had both composer 1.x and composer 2.x
+installed and they exist on your path as `composer` and `composer2`, respectively. Then you could use:
+```
+bin:
+  composer: 'composer2'
+```
+to route all composer calls from Waffle to Composer 2.x.
+___
+
 
 ## `build-backend`
 Example:
@@ -32,7 +54,11 @@ build-frontend:
   strategy: gulp
   dir: path/to/your/theme
 ```
-If defined, Waffle will use this as the defaults for the `build-backend` task.
+If defined, Waffle will use this as the default for the `build-frontend` task.
+
+Currently supported `strategy` options are `gulp` and `compass`*.
+
+* Note - when using `compass`, Waffle assumes that `gem install` has already run.
 ___
 
 
