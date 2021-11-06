@@ -4,6 +4,8 @@
 
 **[Getting Started](https://github.com/waffle-ops/waffle/wiki/Getting-Started)**
 
+**[Roadmap](https://github.com/waffle-ops/waffle/wiki/Roadmap)**
+
 ___
 
 **[Configuration](https://github.com/waffle-ops/waffle/wiki/Configuration)**
